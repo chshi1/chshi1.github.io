@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chenhao Shi | Academic Homepage</title>
+  <meta name="description" content="Chenhao Shi, Ph.D. student at Beijing Jiaotong University. Research interests: time series forecasting." />
+  <style>
+    :root {
+      --bg: #f7f4ee;
+      --paper: #fffdf8;
+      --ink: #1f2933;
+      --muted: #64727d;
+      --line: #ded6c8;
+      --accent: #8a1f17;
+      --accent-dark: #6f140f;
+      --blue: #2e5e6e;
+      --soft: #f1ebe0;
+      --soft-red: #f5e8e5;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .page { max-width: 1120px; margin: 0 auto; padding: 34px 22px 56px; display: grid; grid-template-columns: 300px 1fr; gap: 28px; }
+    .sidebar { align-self: start; position: sticky; top: 24px; background: var(--paper); border: 1px solid var(--line); box-shadow: 0 8px 24px rgba(31,41,51,0.06); }
+    .side-top { padding: 28px 26px 22px; border-top: 6px solid var(--accent); }
+    .avatar { width: 112px; height: 112px; border-radius: 50%; background: linear-gradient(135deg, var(--soft-red), #fff); border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; color: var(--accent); font-size: 44px; font-weight: 800; margin-bottom: 18px; }
+    h1 { margin: 0; font-size: 34px; line-height: 1.08; letter-spacing: -0.02em; }
+    .cn { color: var(--muted); font-size: 19px; margin: 3px 0 12px; }
+    .role { margin: 12px 0 4px; font-weight: 700; }
+    .affiliation { color: var(--muted); }
+    .contact { border-top: 1px solid var(--line); padding: 18px 26px 22px; }
+    .linkline { margin: 8px 0; font-size: 15px; word-break: break-word; }
+    .linklabel { display: inline-block; min-width: 58px; color: var(--muted); font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .chip { background: var(--soft); border: 1px solid var(--line); color: #39454d; padding: 5px 9px; border-radius: 999px; font-size: 12px; }
+    .content { min-width: 0; }
+    .topnav { background: var(--paper); border: 1px solid var(--line); padding: 14px 18px; margin-bottom: 18px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; box-shadow: 0 6px 18px rgba(31,41,51,0.04); }
+    .topnav a { color: var(--accent-dark); font-weight: 700; font-size: 14px; }
+    .section { background: var(--paper); border: 1px solid var(--line); padding: 28px 32px; margin-bottom: 18px; box-shadow: 0 6px 18px rgba(31,41,51,0.04); }
+    h2 { margin: 0 0 14px; padding-bottom: 9px; border-bottom: 1px solid var(--line); color: var(--accent); font-size: 25px; }
+    h3 { margin: 0 0 5px; font-size: 19px; color: #526671; line-height: 1.38; }
+    p { margin: 0 0 12px; }
+    ul { margin: 0; padding-left: 20px; }
+    li { margin-bottom: 7px; }
+    .news { margin: 0; padding-left: 20px; }
+    .pub { padding: 3px 0; }
+    .pub-title { font-weight: 780; font-size: 19px; line-height: 1.42; color: #526671; }
+    .authors { font-style: italic; color: #26323b; margin-top: 6px; }
+    .venue { margin-top: 7px; color: var(--muted); }
+    .badges { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
+    .badge { border: 1px solid var(--line); background: #fbfaf6; color: var(--accent-dark); font-size: 12px; border-radius: 4px; padding: 3px 7px; font-weight: 650; }
+    .note { margin-top: 14px; padding: 11px 13px; background: #fbfaf6; border-left: 3px solid var(--accent); color: var(--muted); font-size: 14px; }
+    .footer { color: var(--muted); font-size: 13px; text-align: center; margin-top: 20px; }
+    @media (max-width: 860px) {
+      .page { grid-template-columns: 1fr; padding: 22px 14px 42px; }
+      .sidebar { position: static; }
+      .section { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <aside class="sidebar" aria-label="Profile sidebar">
+      <div class="side-top">
+        <div class="avatar" aria-hidden="true">时</div>
+        <h1>Chenhao Shi</h1>
+        <div class="cn">时晨昊</div>
+        <div class="role">Ph.D. Student</div>
+        <div class="affiliation">Beijing Jiaotong University</div>
+        <div class="chips" aria-label="Research keywords">
+          <span class="chip">Time Series Forecasting</span>
+          <span class="chip">Multivariate Forecasting</span>
+          <span class="chip">Exogenous Variables</span>
+        </div>
+      </div>
+      <div class="contact">
+        <div class="linkline"><span class="linklabel">Email</span><a href="mailto:24110131@bjtu.edu.cn">24110131@bjtu.edu.cn</a></div>
+        <div class="linkline"><span class="linklabel">ORCID</span><a href="https://orcid.org/0009-0008-3900-3272">0009-0008-3900-3272</a></div>
+      </div>
+    </aside>
+
+    <div class="content">
+      <nav class="topnav" aria-label="Section navigation">
+        <a href="#about">About</a>
+        <a href="#news">News</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <section class="section" id="about">
+        <h2>About</h2>
+        <p>I am a Ph.D. student at Beijing Jiaotong University. My research focuses on time series forecasting, especially multivariate forecasting, forecasting with known future exogenous variables, and lightweight forecasting model design.</p>
+        <p>This temporary homepage lists only public academic information and does not include ongoing submissions or unpublished manuscript titles.</p>
+      </section>
+
+      <section class="section" id="news">
+        <h2>News</h2>
+        <ul class="news">
+          <li><strong>Nov. 2025</strong>: Our paper on multi-scale patch recursion for multivariate time series forecasting is listed as an AAAI-26 Poster.</li>
+        </ul>
+      </section>
+
+      <section class="section" id="research">
+        <h2>Research Interests</h2>
+        <ul>
+          <li>Multivariate time series forecasting</li>
+          <li>Forecasting with future exogenous variables</li>
+          <li>Channel dependency modeling and lightweight architectures</li>
+          <li>Reliable evaluation and reproducible analysis of forecasting models</li>
+        </ul>
+      </section>
+
+      <section class="section" id="publications">
+        <h2>Publications</h2>
+        <article class="pub">
+          <div class="pub-title">Unifying Channel Independence and Mixing: Multi-Scale Patch Recursion for Global–Local Representation Synergy in Multivariate Time Series Forecasting</div>
+          <div class="authors">Wenhao Zhang, Chun Zhang, Wei Bai, Ning Zhang, X. C. Gao, Yuxin Jia, <strong>Chenhao Shi</strong>, and Shaoxiong Pang</div>
+          <div class="venue">AAAI Conference on Artificial Intelligence, 2026. Poster.</div>
+          <div class="badges"><span class="badge">AAAI-26</span><span class="badge">Poster</span><span class="badge">Time Series Forecasting</span></div>
+        </article>
+      </section>
+
+      <section class="section" id="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:24110131@bjtu.edu.cn">24110131@bjtu.edu.cn</a></p>
+        <p>ORCID: <a href="https://orcid.org/0009-0008-3900-3272">https://orcid.org/0009-0008-3900-3272</a></p>
+        <div class="note">For OpenReview/KDD profile use, deploy this file to a public URL and use that URL as the homepage.</div>
+      </section>
+
+      <div class="footer">Last updated: July 2026 · Chenhao Shi / 时晨昊</div>
+    </div>
+  </main>
+</body>
+</html>

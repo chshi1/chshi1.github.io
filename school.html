@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>时晨昊 | 北京交通大学个人主页</title>
+  <meta name="description" content="时晨昊，北京交通大学博士研究生，研究方向为时间序列预测。" />
+  <style>
+    :root {
+      --bg: #f6f3ec;
+      --paper: #fffdf8;
+      --ink: #1f2933;
+      --muted: #66737c;
+      --line: #ded6c8;
+      --bjtu-red: #8b0000;
+      --bjtu-red-2: #a62a23;
+      --blue: #2d6070;
+      --soft-red: #f4e9e7;
+      --soft: #f1ebe0;
+      --gold: #c9a46b;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.7;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .topbar { background: var(--bjtu-red); color: #fff; border-bottom: 4px solid var(--gold); }
+    .topbar-inner { max-width: 1120px; margin: 0 auto; padding: 18px 24px; display: flex; justify-content: space-between; gap: 20px; align-items: center; }
+    .school-title { font-size: 24px; font-weight: 850; letter-spacing: 0.04em; }
+    .school-subtitle { font-size: 14px; opacity: 0.88; }
+    .nav { display: flex; flex-wrap: wrap; gap: 14px; font-size: 14px; }
+    .nav a { color: #fff; font-weight: 650; opacity: 0.95; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 24px 54px; }
+    .profile { display: grid; grid-template-columns: 310px 1fr; gap: 24px; align-items: start; }
+    .side, .main { background: var(--paper); border: 1px solid var(--line); box-shadow: 0 8px 22px rgba(31,41,51,0.06); }
+    .side { position: sticky; top: 22px; }
+    .side-inner { padding: 24px; }
+    .avatar {
+      width: 118px; height: 118px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--soft-red), #fff);
+      border: 1px solid var(--line);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 42px; font-weight: 850; color: var(--bjtu-red);
+      margin-bottom: 18px;
+    }
+    h1 { margin: 0; font-size: 34px; letter-spacing: 0.02em; }
+    .en-name { color: var(--muted); margin-top: 2px; font-size: 16px; }
+    .position { margin-top: 14px; padding: 10px 12px; background: var(--soft-red); border-left: 4px solid var(--bjtu-red); font-weight: 700; }
+    .info-list { margin-top: 18px; border-top: 1px solid var(--line); }
+    .info-row { padding: 11px 0; border-bottom: 1px solid var(--line); }
+    .info-label { color: var(--muted); font-size: 13px; }
+    .info-value { margin-top: 2px; word-break: break-word; }
+    .chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 16px; }
+    .chip { background: var(--soft); border: 1px solid var(--line); color: #39454d; padding: 4px 8px; border-radius: 999px; font-size: 12px; }
+    .main { padding: 28px 32px; }
+    h2 { color: var(--bjtu-red); margin: 0 0 14px; padding-bottom: 9px; border-bottom: 1px solid var(--line); font-size: 24px; }
+    section + section { margin-top: 30px; }
+    p { margin: 0 0 12px; }
+    ul { margin: 0; padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .pub { padding: 2px 0; }
+    .pub-title { font-size: 18px; font-weight: 780; line-height: 1.45; color: #526671; }
+    .authors { margin-top: 5px; font-style: italic; color: #26323b; }
+    .venue { margin-top: 5px; color: var(--muted); }
+    .badges { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
+    .badge { border: 1px solid var(--line); background: #fbfaf6; color: var(--bjtu-red); font-size: 12px; border-radius: 4px; padding: 3px 7px; font-weight: 650; }
+    .warning { font-size: 13px; color: var(--muted); background: #fbfaf6; border: 1px dashed var(--line); padding: 10px 12px; margin-top: 18px; }
+    .footer { margin-top: 22px; color: var(--muted); text-align: center; font-size: 13px; }
+    @media (max-width: 860px) {
+      .profile { grid-template-columns: 1fr; }
+      .side { position: static; }
+      .topbar-inner { flex-direction: column; align-items: flex-start; }
+      .main, .side-inner { padding: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <div class="school-title">北京交通大学</div>
+        <div class="school-subtitle">Beijing Jiaotong University · Academic Profile</div>
+      </div>
+      <nav class="nav" aria-label="页面导航">
+        <a href="#about">个人简介</a>
+        <a href="#research">研究方向</a>
+        <a href="#publications">代表性成果</a>
+        <a href="#contact">联系方式</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="profile">
+      <aside class="side" aria-label="个人基本信息">
+        <div class="side-inner">
+          <div class="avatar" aria-hidden="true">时</div>
+          <h1>时晨昊</h1>
+          <div class="en-name">Chenhao Shi</div>
+          <div class="position">博士研究生</div>
+          <div class="chips" aria-label="研究关键词">
+            <span class="chip">时间序列预测</span>
+            <span class="chip">多变量预测</span>
+            <span class="chip">外生变量建模</span>
+          </div>
+          <div class="info-list">
+            <div class="info-row">
+              <div class="info-label">所在单位</div>
+              <div class="info-value">北京交通大学</div>
+            </div>
+            <div class="info-row">
+              <div class="info-label">研究方向</div>
+              <div class="info-value">时间序列预测</div>
+            </div>
+            <div class="info-row">
+              <div class="info-label">英文研究方向</div>
+              <div class="info-value">Time Series Forecasting</div>
+            </div>
+            <div class="info-row">
+              <div class="info-label">电子邮箱</div>
+              <div class="info-value"><a href="mailto:24110131@bjtu.edu.cn">24110131@bjtu.edu.cn</a></div>
+            </div>
+            <div class="info-row">
+              <div class="info-label">ORCID</div>
+              <div class="info-value"><a href="https://orcid.org/0009-0008-3900-3272">0009-0008-3900-3272</a></div>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <article class="main">
+        <section id="about">
+          <h2>个人简介</h2>
+          <p>时晨昊，北京交通大学博士研究生，主要研究方向为时间序列预测。当前研究关注多变量时间序列预测、未来外生变量建模、轻量化预测模型设计以及预测模型的可靠评估。</p>
+          <p>本页面用于展示公开学术信息，暂不列出正在投稿或尚未公开的论文题目与项目细节。</p>
+        </section>
+
+        <section id="research">
+          <h2>研究方向</h2>
+          <ul>
+            <li>多变量时间序列预测</li>
+            <li>含未来外生变量的时间序列预测</li>
+            <li>通道依赖建模与轻量化预测架构</li>
+            <li>时间序列预测模型的实验评估与可复现分析</li>
+          </ul>
+        </section>
+
+        <section id="publications">
+          <h2>代表性成果</h2>
+          <div class="pub">
+            <div class="pub-title">Unifying Channel Independence and Mixing: Multi-Scale Patch Recursion for Global–Local Representation Synergy in Multivariate Time Series Forecasting</div>
+            <div class="authors">Wenhao Zhang, Chun Zhang, Wei Bai, Ning Zhang, X. C. Gao, Yuxin Jia, <strong>Chenhao Shi</strong>, and Shaoxiong Pang</div>
+            <div class="venue">AAAI Conference on Artificial Intelligence, 2026. Poster.</div>
+            <div class="badges"><span class="badge">AAAI-26</span><span class="badge">Poster</span><span class="badge">Time Series Forecasting</span></div>
+          </div>
+        </section>
+
+        <section id="contact">
+          <h2>联系方式</h2>
+          <p>单位：北京交通大学</p>
+          <p>邮箱：<a href="mailto:24110131@bjtu.edu.cn">24110131@bjtu.edu.cn</a></p>
+          <p>ORCID：<a href="https://orcid.org/0009-0008-3900-3272">https://orcid.org/0009-0008-3900-3272</a></p>
+        </section>
+
+        <div class="warning">说明：如需作为 OpenReview/KDD 个人资料中的 homepage，请将本页面部署到可公开访问的网址；如需作为“学校个人主页”，建议部署到学校、学院或实验室域名下。</div>
+      </article>
+    </div>
+    <div class="footer">最后更新：2026年7月 · 时晨昊 / Chenhao Shi</div>
+  </main>
+</body>
+</html>
